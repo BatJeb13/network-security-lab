@@ -1,4 +1,4 @@
-# Networking Basics: IP addresses, Subnet Masks and ports
+# Networking Basics 1: IP addresses, Subnet Masks and ports
 
 ## What is an IP address?
 
@@ -62,10 +62,10 @@
 
 #### examples
 
-|/8 = 255.0.0.0|
-|/16|255.255.0.0|
-|/24|255.255.255.0|
-|/32|255.255.255.255|
+/8 = 255.0.0.0  
+/16 = 255.255.0.0  
+/24 = 255.255.255.0  
+/32 = 255.255.255.255
 
 - For /24 in theory there is a address range of 256 for 0 to 255.
 
